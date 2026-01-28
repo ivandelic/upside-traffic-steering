@@ -1,0 +1,14 @@
+defaultNamespace: default
+
+targetCustomizations:
+  - name: oke-ams
+    clusterName: oke-ams
+    yaml:
+      paths:
+        - ams
+
+  - name: oke-lhr
+    clusterName: oke-lhr
+    yaml:
+      paths:
+        - lhr
